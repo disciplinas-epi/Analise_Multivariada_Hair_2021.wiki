@@ -9,5 +9,3 @@ Nesta página apresentamos e indicamos onde encontrar o material organizado dura
 
 ## Conteúdo 2: Análise Fatorial   
 
-
-## Conteúdo 3: 
