@@ -6,4 +6,5 @@ Nesta página apresentamos e indicamos onde encontrar o material organizado dura
 
 ## Conteúdo 1: Análise de Componentes Principais
 
+
 ## Conteúdo 2: Análise Fatorial   
