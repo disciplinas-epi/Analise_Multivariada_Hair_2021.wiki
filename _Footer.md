@@ -1,0 +1,2 @@
+## Conteúdo 3: Análise de agrupamentos
+Nesta sessão apresentamos o conteúdo teórico do capítulo 8 do livro "Análise Multivariada de Dados", publicado em 2009, de autoria de Joseph F. Hair Jr. e colaboradores.   em formato de slides
