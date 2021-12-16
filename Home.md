@@ -1,1 +1,1 @@
-Welcome to the Analise_Multivariada_Hair_2021 wiki!
+Welcome to the Analise Multivariada edição 2021 (Hair et al. 2009) wiki!
