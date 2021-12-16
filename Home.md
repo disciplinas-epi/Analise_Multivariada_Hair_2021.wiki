@@ -1,1 +1,3 @@
-Welcome to the Analise Multivariada edição 2021 (Hair et al. 2009) wiki!
+Bem vindos ao conteúdo da disciplina de estudo dirigido de **Analise Multivariada** edição 2021 (Hair et al. 2009)!
+
+Nesta página apresentamos e indicamos onde encontrar o material organizado durante a disciplina. Esperamos que seja um conteúdo útil para quem deseja se aventurar no mundo da análise multivariada. Nem todas as análises foram abordadas ao longo da disciplina, afinal, são muitos os tipos de análises. 
